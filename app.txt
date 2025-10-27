@@ -1,2 +1,3 @@
 App Title:SuperApp
+Feature: Alice feature
 Version:1.0
